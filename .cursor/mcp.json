@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "warhammer-oracle": {
+      "command": "npx",
+      "args": ["-y", "warhammer-oracle"]
+    }
+  }
+}
